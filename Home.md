@@ -1,1 +1,3 @@
-Welcome to the vo_main wiki!
+# simple summary  
+
+Application that allows you to vote on the list of questions, using the Ethereum tokens. The voting results can be shown to users, as well as transferred to the specified smart contracts to implement the decision logic.  
