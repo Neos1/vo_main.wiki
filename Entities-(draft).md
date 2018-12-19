@@ -55,3 +55,16 @@
 
 ## Sheets  
 
+### Sheets  
+| Name | Description |
+| --- | --- |
+| id | sheet unique identifier |
+| name | sheet name or name hash |
+
+### Sheets entries 
+| Name | Description |
+| --- | --- |
+| id | Unique record number
+| sheet_id | Sheet id
+| text | Message or hash of the message (or address in the SWARM)
+| from | The address that initiated the entry (possibly an array)
