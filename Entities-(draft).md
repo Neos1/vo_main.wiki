@@ -47,6 +47,7 @@ Describes all user groups connected to the project, custom or ERC-20 tokens. All
 | type | group type (custom, erc20) |
 
 ### "Custom" tokens  
+Controlled user groups  
 
 | Name | Description |
 | --- | --- |
