@@ -38,6 +38,8 @@
 
 ### User groups list  
 
+Describes all user groups connected to the project, custom or ERC-20 tokens. Allows you to connect a ready-made group, for example from another project.  
+
 | Name | Description |
 | --- | --- |
 | name | the name of the group displayed in the project or the group name hash |
@@ -55,13 +57,16 @@
 
 ## Sheets  
 
-### Sheets  
+Used to deliver and store information from different parts of a distributed project to a control / voting panel.  
+
+### Sheet types  
 | Name | Description |
 | --- | --- |
 | id | sheet unique identifier |
 | name | sheet name or name hash |
 
-### Sheets entries 
+### Sheets entries  
+
 | Name | Description |
 | --- | --- |
 | id | Unique record number
