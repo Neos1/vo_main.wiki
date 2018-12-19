@@ -21,6 +21,19 @@
 | time | Maximum voting time in minutes. If the quorum is not reached during this time - the question is removed from the vote - that is, it is considered that there is no voting result. |
 | values{} | an object containing additional fields that need to be specified when voting. |
 
+### Votings  
+
+| Name | Description |
+| --- | --- |
+| id | unique (within the project) voting id |
+| start  |  the start time of the voting |
+| starter_group_id | id of the group of the user who started the voting |
+| starter_addr | the address of the user who launched the vote |
+| question_id | id of the voting question |
+| values ​​{} | values ​​suggested by voting |
+| current_conditions {} | an object that describes the current voting parameters (which groups and what percentage of each group has already voted) |
+| result | the result of the vote (0 - a negative decision was made, 1 - a positive decision was made, 2 - no decision was made (there was not enough quorum), 3 - voting in progress) |
+
 ## Users   
 
 
