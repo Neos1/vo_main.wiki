@@ -36,6 +36,22 @@
 
 ## Users   
 
+### User groups list  
+
+| Name | Description |
+| --- | --- |
+| name | the name of the group displayed in the project or the group name hash |
+| address | is the contract address for Custom or ERC-20 tokens. |
+| type | group type (custom, erc20) |
+
+### "Custom" tokens  
+
+| Name | Description |
+| --- | --- |
+| name |  group name or group name hash |
+| totalsupply |  the total number of tokens |
+| admin_addr |  address of the group administrator who can distribute tokens |
+| owner_addr |  The address of the owner of the tokens, in our case the address of the voting contract |
 
 ## Sheets  
 
