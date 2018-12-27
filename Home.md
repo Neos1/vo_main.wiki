@@ -22,3 +22,7 @@ Send funds to any participants (for example, in order to replenish their wallet)
 Decentralized projects developed on Ethereum have a need to set parameters (change the logic of operation) of the system during the work. However, a change to this logic often must be approved by investors or another group of stakeholders. This application allows any number of interested parties (such as owners, the development team, and even the users themselves) to directly influence the operation of the application, changing their smart contract parameters by their voting.
 
 Also, within the framework of work on projects related to decentralization, it is logical to fix decisions that do not directly affect smart contracts, but require transparent voting and fixing the results of this vote. This is especially important when there are a lot of interested parties so that the voice of each participant is fixed.
+
+## Main scheme  
+ 
+![votingscheme](https://user-images.githubusercontent.com/10712483/50479977-e38b8380-0a0b-11e9-9e66-f0321b26d929.png)
