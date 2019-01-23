@@ -1,10 +1,19 @@
 These are the first assumptions about project's roadmap  
 
-1. Master for first init (MVP1)
-2. ~~Existing ERC20 admins list (no need at this moment)~~
-3. Deploy project smartcontract
-4. Deploy ERC20 smartcontract
-5. List of "system" questions
-6. Voting process for "system" questions (ERC20 admins) (MVP2)
+### MVP1
 
-That's enough for now...
+- [x] Master for first init (MVP1)
+- [x] Deploy project smartcontract
+- [x] Deploy ERC20 smartcontract
+
+### MVP2
+
+- [ ] New light interface
+- [ ] Deploy project contract with system question's
+- [ ] List of "system" questions (interface)
+
+### Later
+
+- [ ] Voting process for "system" questions (ERC20 admins) (MVP2)
+- [ ] List of voting questions
+
