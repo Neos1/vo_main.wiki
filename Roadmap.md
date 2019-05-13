@@ -12,8 +12,13 @@ These are the first assumptions about project's roadmap
 - [ ] Deploy project contract with system question's
 - [ ] List of "system" questions (interface)
 
+### MVP2.1
+
+- [ ] Show votings
+- [ ] Start voting process for "system" questions (ERC20 admins)
+- [ ] Voting for system questions
+
 ### Later
 
-- [ ] Voting process for "system" questions (ERC20 admins) (MVP2)
 - [ ] List of voting questions
 
