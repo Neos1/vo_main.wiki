@@ -8,9 +8,9 @@ These are the first assumptions about project's roadmap
 
 ### MVP2
 
-- [ ] New light interface
-- [ ] Deploy project contract with system question's
-- [ ] List of "system" questions (interface)
+- [x] New light interface
+- [x] Deploy project contract with system question's
+- [x] List of "system" questions (interface)
 
 ### MVP2.1
 
