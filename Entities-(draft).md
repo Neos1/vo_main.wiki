@@ -55,22 +55,3 @@ Controlled user groups
 | totalsupply |  the total number of tokens |
 | admin_addr |  address of the group administrator who can distribute tokens |
 | owner_addr |  The address of the owner of the tokens, in our case the address of the voting contract |
-
-## Sheets  
-
-Used to deliver and store information from different parts of a distributed project to a control / voting panel.  
-
-### Sheet types  
-| Name | Description |
-| --- | --- |
-| id | sheet unique identifier |
-| name | sheet name or name hash |
-
-### Sheets entries  
-
-| Name | Description |
-| --- | --- |
-| id | Unique record number
-| sheet_id | Sheet id
-| text | Message or hash of the message (or address in the SWARM)
-| from | The address that initiated the entry (possibly an array)
