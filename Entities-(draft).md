@@ -5,7 +5,6 @@
 | Name | Description |
 | --- | --- |
 | id | Unique ID of the group of questions |
-| type | Is a "system" group or not (0 - system, 1 - user) |
 | name | Name or hash of the name of the group of questions |
 
 ### Question to vote  
@@ -20,6 +19,8 @@
 | conditions {} | An object containing information about who can run the vote and who can vote (depends on who starts the vote). The structure of the object will be determined later. |
 | time | Maximum voting time in minutes. If the quorum is not reached during this time - the question is removed from the vote - that is, it is considered that there is no voting result. |
 | values{} | an object containing additional fields that need to be specified when voting. |
+| starter_formula | fourmula, which using at the start of voting about this question, for checking user permission start voting about this question |
+| voting_formula | fourmula, which using at the end of voting about this question, for calculating voting result |
 
 ### Votings  
 
