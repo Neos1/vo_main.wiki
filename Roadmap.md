@@ -14,11 +14,9 @@ These are the first assumptions about project's roadmap
 
 ### MVP2.1
 
-- [ ] Show votings
+- [x] Show votings
 - [ ] Start voting process for "system" questions (ERC20 admins)
 - [ ] Voting for system questions
-
-### Later
-
 - [ ] List of voting questions
+- [x] Custom token smartcontract
 
