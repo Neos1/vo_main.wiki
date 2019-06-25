@@ -20,3 +20,7 @@ These are the first assumptions about project's roadmap
 - [ ] List of voting questions
 - [x] Custom token smartcontract
 
+### MVP2.2
+
+- [ ] Bugfixes, many bugfixes
+
